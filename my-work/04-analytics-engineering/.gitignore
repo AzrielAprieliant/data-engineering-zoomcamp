@@ -1,0 +1,8 @@
+*.duckdb
+*.duckdb.wal
+data/
+*.parquet
+*.csv.gz
+logs/
+target/
+dbt_packages/
